@@ -1,0 +1,77 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+
+@font-face {
+  font-family: "Archivo Variable";
+  src: url("./fonts/archivo-latin-wdth-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+
+/* Brand tokens. Each becomes a utility: bg-heights-700, text-marigold, etc. */
+@theme {
+  --font-sans: "Archivo Variable", "Helvetica Neue", Arial, sans-serif;
+
+  --color-heights-50: #f0f6ee;
+  --color-heights-200: #cfe5c9;
+  --color-heights-500: #498b3b; /* logo green: large shapes only, not small text */
+  --color-heights-700: #276527; /* text-safe green */
+  --color-heights-900: #0d3b2a; /* evening green, from the Impact Summit artwork */
+  --color-marigold: #ffb100;    /* existing site accent */
+  --color-brick: #8e2a35;       /* rowhouse brick */
+  --color-ink: #17211b;
+
+  --container-page: 80rem;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; } /* clears the sticky header */
+  @media (width >= 64rem) { html { scroll-padding-top: 6.5rem; } }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
+
+/* The row of small blocks under a Baltimore rowhouse cornice */
+@utility dentils {
+  background-image: repeating-linear-gradient(90deg, currentColor 0 8px, transparent 8px 16px);
+}
+
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-height: 3rem;
+  padding: 0.625rem 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  transition: background-color 150ms, color 150ms;
+}
+
+@utility display {
+  font-stretch: 125%;
+  font-weight: 850;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+/* Windows in the homes chart: dark until the chart is lit */
+@utility pane {
+  width: var(--w);
+  height: calc(var(--w) * 1.4);
+  background-color: rgb(0 0 0 / 0.28);
+  transition: background-color 400ms;
+}
+
+/* Outline icons that take the colour of the text around them */
+@utility icon {
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
