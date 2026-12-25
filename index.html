@@ -35,20 +35,20 @@
   <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /> <rect width="4" height="12" x="2" y="9" /> <circle cx="4" cy="4" r="2" /></symbol>
 </svg>
 
-<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-4 focus:py-3 focus:font-bold">Skip to content</a>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-4 focus:py-3 focus:font-bold">Skip to content</a>
 
-<!-- Concept notice: remove before launch -->
-<p class="bg-black px-5 py-1.5 text-center text-sm font-medium text-white">Unofficial redesign concept by MossByte Agency</p>
+<!-- Concept notice, stays visible while scrolling: remove before launch -->
+<aside aria-label="About this demo" class="top-0 z-30 flex h-8 items-center justify-center bg-black px-2 text-center text-xs font-medium text-white sm:text-sm [@media(min-height:20rem)]:sticky">Unofficial redesign concept by MossByte Agency</aside>
 
 <!-- Announcement: replaces the pop-up on the current site -->
-<div class="bg-heights-900 text-white">
-  <p class="mx-auto flex max-w-page flex-wrap items-center gap-x-4 px-5 py-2.5 text-base sm:px-8">
-    <span class="flex items-center gap-2.5"><svg class="icon size-5 text-marigold" aria-hidden="true"><use href="#i-calendar-days"/></svg><span>Park Heights Impact Summit, Thursday, January 28, 2027</span></span>
-    <a href="#summit" class="font-bold text-marigold underline underline-offset-4 hover:text-white">See the details</a>
+<aside aria-label="Announcement" class="bg-heights-900 text-white">
+  <p class="mx-auto flex max-w-page flex-wrap items-center gap-x-4 px-5 py-2.5 text-sm sm:px-8 sm:text-base">
+    <span class="flex items-center gap-2.5"><svg class="icon size-5 text-marigold" aria-hidden="true"><use href="#i-calendar-days"/></svg><span><span class="max-sm:hidden">Park Heights </span>Impact Summit, <span class="max-sm:hidden">Thursday, </span>January 28<span class="max-sm:hidden">, 2027</span></span></span>
+    <a href="#summit" class="inline-block py-0.5 font-bold text-marigold underline underline-offset-4 hover:text-white">See the details</a>
   </p>
-</div>
+</aside>
 
-<header class="sticky top-0 z-20 border-b border-ink/15 bg-white">
+<header class="relative z-20 [@media(min-height:20rem)]:sticky [@media(min-height:20rem)]:top-8 border-b border-ink/15 bg-white">
   <div class="mx-auto flex max-w-page items-center justify-between gap-6 px-5 py-3 sm:px-8">
     <a href="https://boldnewheights.org/" class="shrink-0">
       <img src="https://boldnewheights.org/wp-content/uploads/2026/08/PHR-Logo-FINAL-1-1024x512.png" width="1024" height="512" alt="Park Heights Renaissance home" class="-mx-1 h-14 w-auto lg:h-20">
@@ -59,7 +59,7 @@
         <path class="hidden group-aria-expanded:block" d="M5 5l18 18M23 5L5 23"/>
       </svg>
     </button>
-    <nav id="menu" aria-label="Main" class="absolute inset-x-0 top-full hidden max-h-[calc(100dvh-5rem)] overflow-y-auto bg-white px-5 pb-6 shadow-xl lg:static lg:block lg:max-h-none lg:overflow-visible lg:p-0 lg:shadow-none">
+    <nav id="menu" aria-label="Main" class="absolute inset-x-0 top-full hidden max-h-[calc(100dvh-7rem)] overflow-y-auto bg-white px-5 pb-6 shadow-xl lg:static lg:block lg:max-h-none lg:overflow-visible lg:p-0 lg:shadow-none">
       <ul class="flex flex-col text-lg font-semibold lg:flex-row lg:items-center lg:gap-6 lg:text-base xl:gap-8">
         <li><a class="block py-3 hover:text-heights-700 hover:underline hover:underline-offset-8" href="https://boldnewheights.org/about-us/">About</a></li>
         <li><a class="block py-3 hover:text-heights-700 hover:underline hover:underline-offset-8" href="#impact">Impact</a></li>
@@ -67,29 +67,29 @@
         <li><a class="block py-3 hover:text-heights-700 hover:underline hover:underline-offset-8" href="https://boldnewheights.org/events/">Events</a></li>
         <li><a class="block py-3 hover:text-heights-700 hover:underline hover:underline-offset-8" href="#news">News</a></li>
         <li><a class="block py-3 hover:text-heights-700 hover:underline hover:underline-offset-8" href="https://boldnewheights.org/contact/">Contact</a></li>
-        <li class="mt-3 lg:mt-0"><a class="btn w-full bg-heights-700 text-white hover:bg-heights-900" href="https://boldnewheights.networkforgood.com/projects/30977-phr-website"><svg class="icon size-5" aria-hidden="true"><use href="#i-heart"/></svg>Donate</a></li>
+        <li class="mt-3 lg:mt-0"><a class="btn w-full bg-heights-700 text-white hover:bg-heights-900" href="https://boldnewheights.networkforgood.com/projects/30977-phr-website"><svg class="icon size-5" aria-hidden="true"><use href="#i-heart"/></svg><span class="text-left leading-tight"><span class="block">Donate</span> <span class="block text-sm font-medium">on PHR's official site</span></span></a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1" class="outline-none">
 
 <!-- Hero: the tagline beside three Baltimore rowhouses -->
 <section class="overflow-hidden bg-heights-700 text-white">
-  <div class="mx-auto grid max-w-page gap-12 px-5 pt-12 sm:px-8 lg:grid-cols-[1.12fr_1fr] lg:gap-14 lg:pt-14">
+  <div class="mx-auto grid max-w-page gap-8 px-5 pt-8 sm:gap-12 sm:px-8 sm:pt-12 lg:grid-cols-[1.12fr_1fr] lg:gap-14 lg:pt-14">
     <div class="self-center lg:pb-16">
       <h1 class="display text-[clamp(2rem,10.4vw,4.75rem)] leading-[0.98] lg:text-[clamp(3rem,5.1vw,4.5rem)]">
         <span class="block">Live here.</span>
         <span class="block">Play here.</span>
         <span class="block">Thrive here.</span>
       </h1>
-      <p class="mt-7 max-w-[34rem] text-xl leading-relaxed">
-        More than 22,000 people across 12 Baltimore neighborhoods call Park Heights home. We bring residents, businesses and public partners together to rebuild it with them, and without displacing them.
+      <p class="mt-5 max-w-[34rem] text-lg leading-relaxed sm:mt-7 sm:text-xl sm:leading-relaxed">
+        We bring residents, businesses and public partners together to rebuild Park Heights<span class="max-sm:hidden"> with the more than 22,000 people who call its 12 Baltimore neighborhoods home, and without displacing them</span>.
       </p>
-      <div class="mt-9 flex flex-wrap gap-4">
-        <a href="https://boldnewheights.networkforgood.com/projects/30977-phr-website" class="btn bg-marigold text-ink hover:bg-white"><svg class="icon size-5" aria-hidden="true"><use href="#i-heart"/></svg>Donate</a>
-        <a href="#start" class="btn border-2 border-white hover:bg-white hover:text-heights-700">Find what you need</a>
+      <div class="mt-6 flex flex-wrap gap-3 sm:mt-9 sm:gap-4">
+        <a href="https://boldnewheights.networkforgood.com/projects/30977-phr-website" class="btn bg-marigold text-ink hover:bg-white"><svg class="icon size-5" aria-hidden="true"><use href="#i-heart"/></svg><span class="text-left leading-tight"><span class="block">Donate</span> <span class="block text-sm font-medium">on PHR's official site</span></span></a>
+        <a href="#start" class="btn border-2 border-white hover:bg-white hover:text-heights-700">Find help</a>
       </div>
     </div>
 
@@ -141,8 +141,8 @@
     <div>
       <h3 class="border-b-4 border-brick flex items-center gap-3 pb-3 text-xl font-bold"><svg class="icon size-7 text-heights-700" aria-hidden="true"><use href="#i-hand-heart"/></svg>I want to back this work</h3>
       <ul class="mt-3 font-medium text-heights-700">
-        <li><a class="block py-2 underline decoration-heights-200 decoration-2 underline-offset-4 hover:decoration-heights-700" href="https://boldnewheights.networkforgood.com/projects/30977-phr-website">Make a donation</a></li>
-        <li><a class="block py-2 underline decoration-heights-200 decoration-2 underline-offset-4 hover:decoration-heights-700" href="https://boldnewheights.networkforgood.com/events/84772-park-heights-impact-summit-2027">Sponsor the Impact Summit</a></li>
+        <li><a class="block py-2 underline decoration-heights-200 decoration-2 underline-offset-4 hover:decoration-heights-700" href="https://boldnewheights.networkforgood.com/projects/30977-phr-website">Make a donation (official site)</a></li>
+        <li><a class="block py-2 underline decoration-heights-200 decoration-2 underline-offset-4 hover:decoration-heights-700" href="https://boldnewheights.networkforgood.com/events/84772-park-heights-impact-summit-2027">Sponsor the Impact Summit (official site)</a></li>
         <li><a class="block py-2 underline decoration-heights-200 decoration-2 underline-offset-4 hover:decoration-heights-700" href="mailto:engage@phrmd.org">Talk to us about partnering</a></li>
         <li><a class="block py-2 underline decoration-heights-200 decoration-2 underline-offset-4 hover:decoration-heights-700" href="https://boldnewheights.org/employment/">Join our team</a></li>
       </ul>
@@ -156,11 +156,14 @@
     <div class="contents gap-x-14 lg:grid lg:grid-cols-[1.1fr_1fr]">
       <div>
         <h2 class="display text-4xl leading-[1.05] sm:text-5xl">Every window is a home.</h2>
-        <p class="mt-6 max-w-[36rem] text-xl leading-relaxed">
-          These six developments add up to <strong class="text-marigold"><span id="total">756</span> homes</strong> we have started, supported or co-developed in Park Heights. Dark windows are still being built.
-        </p>
+        <p class="mt-6 max-w-[36rem] text-xl leading-relaxed"><strong class="text-marigold"><span data-sum="all">756</span> homes</strong> across six developments that PHR has started, supported or co-developed.</p>
+        <ul class="mt-5 space-y-2">
+          <li class="flex gap-3"><i aria-hidden="true" class="mt-1.5 h-5 w-3.5 shrink-0 bg-marigold"></i><span><strong><span data-sum="completed">385</span> completed</strong></span></li>
+          <li class="flex gap-3"><i aria-hidden="true" class="mt-1.5 h-5 w-3.5 shrink-0 border-2 border-marigold"></i><span><strong><span data-sum="opened">288</span> planned</strong> at The Terraces, which opened in May 2025</span></li>
+          <li class="flex gap-3"><i aria-hidden="true" class="mt-1.5 h-5 w-3.5 shrink-0 border-2 border-dashed border-white"></i><span><strong><span data-sum="building">83</span> under construction</strong></span></li>
+        </ul>
       </div>
-      <div id="detail" aria-live="polite" class="sticky top-20 z-10 -mx-5 mt-6 min-h-44 bg-heights-900 px-5 py-4 sm:-mx-8 sm:px-8 lg:static lg:mx-0 lg:mt-0 lg:self-end lg:border-l-4 lg:border-marigold lg:py-0 lg:pl-6">
+      <div id="detail" aria-live="polite" class="z-10 [@media(min-height:40rem)]:max-lg:sticky [@media(min-height:40rem)]:max-lg:top-28 -mx-5 mt-6 min-h-44 bg-heights-900 px-5 py-4 sm:-mx-8 sm:px-8 lg:mx-0 lg:mt-0 lg:self-end lg:border-l-4 lg:border-marigold lg:py-0 lg:pl-6">
         <h3 class="text-2xl font-bold" data-name>Cold Spring Lane</h3>
         <p class="mt-1 font-semibold text-marigold" data-status>163 homes, completed summer 2024</p>
         <p class="mt-2 max-w-[34rem]" data-note>Affordable one-, two- and three-bedroom homes for all generations, close to transit.</p>
@@ -168,13 +171,14 @@
     </div>
 
     <div id="street" role="group" aria-label="Choose a development to read about it" class="mt-6 flex flex-wrap items-end lg:mt-14 justify-center gap-x-1 gap-y-10 [--g:4px] [--w:7px] sm:gap-x-1.5 sm:[--g:5px] sm:[--w:9px] lg:flex-nowrap lg:justify-between lg:gap-x-0 lg:[--w:10px] xl:[--g:6px] xl:[--w:12px]">
-      <button type="button" aria-pressed="false" data-homes="84" data-cols="6" data-color="bg-brick" data-status="84 homes, completed winter 2021" data-note="Affordable one-, two- and three-bedroom homes for older adults.">Renaissance Row</button>
-      <button type="button" aria-pressed="false" data-homes="75" data-cols="6" data-color="bg-heights-500" data-status="75 homes, completed October 2023" data-note="Affordable homes for seniors, built in partnership with CHAI.">Woodland Gardens II</button>
-      <button type="button" aria-pressed="false" data-homes="63" data-cols="7" data-color="bg-brick" data-status="63 homes, completed March 2024" data-note="Affordable homes, built in partnership with CHAI.">Woodland Gardens I</button>
-      <button type="button" aria-pressed="true" data-homes="163" data-cols="9" data-color="bg-heights-500" data-status="163 homes, completed summer 2024" data-note="Affordable one-, two- and three-bedroom homes for all generations, close to transit.">Cold Spring Lane</button>
-      <button type="button" aria-pressed="false" data-homes="288" data-cols="15" data-color="bg-brick" data-status="288 homes planned, opened May 2025" data-note="Mixed-income rentals and homes to own on 17 acres of land that sat vacant, developed with the National Housing Partnership.">The Terraces at Park Heights</button>
-      <button type="button" aria-pressed="false" data-homes="83" data-cols="6" data-color="bg-heights-500" data-building data-status="83 homes, under construction" data-note="Affordable homes with green community space and a top floor overlooking Pimlico Race Course, in partnership with BRIDGES CDC.">Residences at Belvedere Place</button>
+      <button type="button" aria-pressed="false" data-homes="84" data-phase="completed" data-when="Completed 2021" data-cols="6" data-color="bg-brick" data-status="84 homes, completed winter 2021" data-note="Affordable one-, two- and three-bedroom homes for older adults.">Renaissance Row</button>
+      <button type="button" aria-pressed="false" data-homes="75" data-phase="completed" data-when="Completed 2023" data-cols="6" data-color="bg-heights-500" data-status="75 homes, completed October 2023" data-note="Affordable homes for seniors, built in partnership with CHAI.">Woodland Gardens II</button>
+      <button type="button" aria-pressed="false" data-homes="63" data-phase="completed" data-when="Completed 2024" data-cols="7" data-color="bg-brick" data-status="63 homes, completed March 2024" data-note="Affordable homes, built in partnership with CHAI.">Woodland Gardens I</button>
+      <button type="button" aria-pressed="true" data-homes="163" data-phase="completed" data-when="Completed 2024" data-cols="9" data-color="bg-heights-500" data-status="163 homes, completed summer 2024" data-note="Affordable one-, two- and three-bedroom homes for all generations, close to transit.">Cold Spring Lane</button>
+      <button type="button" aria-pressed="false" data-homes="288" data-phase="opened" data-when="Opened 2025" data-cols="15" data-color="bg-brick" data-status="288 homes planned, opened May 2025" data-note="Mixed-income rentals and homes to own on 17 acres of land that sat vacant, developed with the National Housing Partnership.">The Terraces at Park Heights</button>
+      <button type="button" aria-pressed="false" data-homes="83" data-phase="building" data-when="Under construction" data-cols="6" data-color="bg-heights-500" data-status="83 homes, under construction" data-note="Affordable homes with green community space and a top floor overlooking Pimlico Race Course, in partnership with BRIDGES CDC.">Residences at Belvedere Place</button>
     </div>
+    <p class="mt-6 pb-8 text-base">Source: <a class="inline-block py-1 font-semibold underline underline-offset-4 hover:text-marigold" href="https://boldnewheights.org/housing-development/">PHR housing development page</a>, last updated <time datetime="2026-08-25">August 25, 2026</time></p>
   </div>
   <div class="bg-white/10">
     <div class="mx-auto flex max-w-page flex-wrap items-center justify-between gap-5 px-5 py-8 sm:px-8">
@@ -186,7 +190,7 @@
 
 <!-- Initiatives -->
 <section id="initiatives" class="mx-auto grid max-w-page gap-x-16 gap-y-12 px-5 py-20 sm:px-8 lg:grid-cols-[1fr_1.15fr] lg:py-28">
-  <div class="lg:sticky lg:top-36 lg:self-start">
+  <div class="lg:sticky lg:top-44 lg:self-start">
     <h2 class="display text-3xl leading-tight sm:text-4xl">Six teams, one plan for Park Heights</h2>
     <p class="mt-5 max-w-[34rem]">Think of us as the community's quarterback. We don't do this work alone. We keep residents, agencies and organizations moving in the same direction.</p>
     <img loading="lazy" src="https://boldnewheights.org/wp-content/uploads/2026/12/2026_Christmas-with-Calais_SW_048-1024x683.jpg" width="1024" height="683" alt="Students and volunteers gathered around a long table at Christmas with Calais" class="mt-8 w-full">
@@ -237,7 +241,7 @@
         <li class="flex gap-3"><svg class="icon mt-0.5 size-6" aria-hidden="true"><use href="#i-map-pin"/></svg>DoubleTree by Hilton Baltimore North, 1726 Reisterstown Road, Pikesville</li>
       </ul>
       <div class="mt-8 flex flex-wrap gap-4">
-        <a href="https://whova.com/portal/registration/WC5F1@GQepl6Q04LZdV3/?preview_image=4" class="btn bg-ink text-white hover:bg-heights-900">Register for the summit</a>
+        <a href="https://whova.com/portal/registration/WC5F1@GQepl6Q04LZdV3/?preview_image=4" class="btn bg-ink text-white hover:bg-heights-900"><span class="text-left leading-tight"><span class="block">Register for the summit</span> <span class="block text-sm font-medium">on the official event site</span></span></a>
         <a href="https://boldnewheights.org/impact-summit/" class="btn border-2 border-ink hover:bg-ink hover:text-white">See the program</a>
       </div>
     </div>
@@ -265,9 +269,9 @@
       <div class="mt-10 bg-heights-50 p-7">
         <h3 class="text-xl font-bold">Park Heights in the press</h3>
         <ul class="mt-3 space-y-4">
-          <li><a class="font-medium underline decoration-heights-500 decoration-2 underline-offset-4 hover:text-heights-700" href="https://www.nytimes.com/2025/06/26/realestate/baltimore-housing-redlining-vacant-buildings.html">Reversing decades of neglect in Baltimore</a><span class="block text-base">The New York Times</span></li>
-          <li><a class="font-medium underline decoration-heights-500 decoration-2 underline-offset-4 hover:text-heights-700" href="https://www.espn.com/horse-racing/story/_/id/40139897/horses-racing-pimlico-preakness-baltimore">What Pimlico's future means for Park Heights</a><span class="block text-base">ESPN</span></li>
-          <li><a class="font-medium underline decoration-heights-500 decoration-2 underline-offset-4 hover:text-heights-700" href="https://www.thebanner.com/community/local-news/park-heights-enoch-pratt-free-library-ULD5ZCNH35EDNBSYK5TVNUOHOQ">A library returns after two decades</a><span class="block text-base">The Baltimore Banner</span></li>
+          <li><a class="inline-block py-0.5 font-medium underline decoration-heights-500 decoration-2 underline-offset-4 hover:text-heights-700" href="https://www.nytimes.com/2025/06/26/realestate/baltimore-housing-redlining-vacant-buildings.html">Reversing decades of neglect in Baltimore</a><span class="block text-base">The New York Times</span></li>
+          <li><a class="inline-block py-0.5 font-medium underline decoration-heights-500 decoration-2 underline-offset-4 hover:text-heights-700" href="https://www.espn.com/horse-racing/story/_/id/40139897/horses-racing-pimlico-preakness-baltimore">What Pimlico's future means for Park Heights</a><span class="block text-base">ESPN</span></li>
+          <li><a class="inline-block py-0.5 font-medium underline decoration-heights-500 decoration-2 underline-offset-4 hover:text-heights-700" href="https://www.thebanner.com/community/local-news/park-heights-enoch-pratt-free-library-ULD5ZCNH35EDNBSYK5TVNUOHOQ">A library returns after two decades</a><span class="block text-base">The Baltimore Banner</span></li>
         </ul>
         <a class="mt-6 inline-block font-bold text-heights-700 underline underline-offset-4" href="https://boldnewheights.org/media-room/">Visit the media room</a>
       </div>
@@ -282,7 +286,7 @@
     <h2 class="display text-4xl leading-[1.05] sm:text-5xl">Help build what comes next.</h2>
     <p class="mt-6 text-xl">Your gift supports homes, jobs, schools and safe public spaces, guided by the people who live in Park Heights.</p>
     <div class="mt-9 flex flex-wrap gap-4">
-      <a href="https://boldnewheights.networkforgood.com/projects/30977-phr-website" class="btn bg-marigold text-ink hover:bg-white"><svg class="icon size-5" aria-hidden="true"><use href="#i-heart"/></svg>Donate</a>
+      <a href="https://boldnewheights.networkforgood.com/projects/30977-phr-website" class="btn bg-marigold text-ink hover:bg-white"><svg class="icon size-5" aria-hidden="true"><use href="#i-heart"/></svg><span class="text-left leading-tight"><span class="block">Donate</span> <span class="block text-sm font-medium">on PHR's official site</span></span></a>
       <a href="mailto:engage@phrmd.org" class="btn border-2 border-white hover:bg-white hover:text-brick">Email us about partnering</a>
     </div>
   </div>
@@ -325,11 +329,17 @@
   };
   menuButton.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
   menu.addEventListener('click', (e) => e.target.closest('a') && setMenu(false));
+  menu.addEventListener('focusout', (e) => e.relatedTarget && !menu.contains(e.relatedTarget) && e.relatedTarget !== menuButton && setMenu(false));
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') { setMenu(false); menuButton.focus(); }
   });
 
   // Homes chart: draws each building from its data-homes value
+  const looks = {
+    completed: { pane: 'group-data-lit/street:bg-marigold' },
+    opened: { pane: 'group-data-lit/street:shadow-[inset_0_0_0_1.5px_var(--color-marigold)]' },
+    building: { facade: 'outline-2 -outline-offset-2 outline-dashed outline-white', pane: 'shadow-[inset_0_0_0_1px_rgb(255_255_255/0.6)]' },
+  };
   const street = document.getElementById('street');
   const detail = document.getElementById('detail');
   const buildings = [...street.querySelectorAll('button')];
@@ -344,19 +354,21 @@
     b.dataset.name = b.textContent.trim();
     b.className = 'group flex cursor-pointer flex-col items-center';
     const blanks = (cols - (homes % cols)) % cols;
-    const state = 'building' in b.dataset ? '' : 'group-data-lit/street:bg-marigold';
+    const { facade, pane } = looks[b.dataset.phase];
     b.innerHTML = `
       <span aria-hidden="true" class="block">
         <span class="-mx-1 block h-2 bg-white/80 group-aria-pressed:bg-marigold"></span>
-        <span class="grid ${b.dataset.color} p-2 pb-3 group-hover:brightness-125 lg:p-3 lg:pb-4" style="gap:var(--g);grid-template-columns:repeat(${cols},var(--w))">
-          ${'<i></i>'.repeat(blanks)}${Array.from({ length: homes }, () => `<i class="pane ${state}" style="transition-delay:${Math.random() * 1400 | 0}ms"></i>`).join('')}
+        <span class="grid ${facade || b.dataset.color} p-2 pb-3 group-hover:brightness-125 lg:p-3 lg:pb-4" style="gap:var(--g);grid-template-columns:repeat(${cols},var(--w))">
+          ${'<i></i>'.repeat(blanks)}${Array.from({ length: homes }, () => `<i class="pane ${pane}" style="transition-delay:${Math.random() * 1400 | 0}ms"></i>`).join('')}
         </span>
       </span>
-      <span class="mt-3 block text-2xl font-extrabold leading-none group-aria-pressed:text-marigold">${homes}</span>
-      <span class="mt-1.5 block h-20 w-0 min-w-full text-sm leading-tight group-aria-pressed:underline group-aria-pressed:underline-offset-4 lg:text-base lg:leading-tight">${b.dataset.name}</span>`;
+      <span class="mt-3 block text-2xl font-extrabold leading-none group-aria-pressed:text-marigold">${homes}<span class="sr-only"> homes, </span></span>
+      <span class="mt-1.5 block h-28 w-0 min-w-full text-sm leading-tight lg:text-base lg:leading-tight"><span class="block font-semibold group-aria-pressed:underline group-aria-pressed:underline-offset-4">${b.dataset.name}<span class="sr-only">, </span></span><span class="mt-1 block text-marigold">${b.dataset.when}</span></span>`;
     b.addEventListener('click', () => show(b));
   });
-  document.getElementById('total').textContent = buildings.reduce((n, b) => n + +b.dataset.homes, 0);
+  document.querySelectorAll('[data-sum]').forEach((el) => {
+    el.textContent = buildings.filter((b) => ['all', b.dataset.phase].includes(el.dataset.sum)).reduce((n, b) => n + +b.dataset.homes, 0);
+  });
   street.classList.add('group/street');
   const light = () => (street.dataset.lit = '');
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) light();

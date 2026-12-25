@@ -26,11 +26,16 @@
 }
 
 @layer base {
-  html { scroll-behavior: smooth; scroll-padding-top: 5rem; } /* clears the sticky header */
-  @media (width >= 64rem) { html { scroll-padding-top: 6.5rem; } }
-  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  html { scroll-behavior: smooth; scroll-padding-top: 7rem; } /* clears the sticky notice and header */
+  @media (width >= 64rem) { html { scroll-padding-top: 8.5rem; } }
+  :focus-visible {
+    /* White ring inside a dark ring, so it shows on every background */
+    outline: 3px solid #fff;
+    box-shadow: 0 0 0 6px var(--color-ink);
+  }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
   }
 }
 
@@ -45,7 +50,8 @@
   justify-content: center;
   gap: 0.625rem;
   min-height: 3rem;
-  padding: 0.625rem 1.5rem;
+  padding: 0.625rem 1rem;
+  @media (width >= 40rem) { padding-inline: 1.5rem; }
   font-weight: 700;
   text-align: center;
   transition: background-color 150ms, color 150ms;
